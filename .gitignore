@@ -1,0 +1,5 @@
+.git/*
+runtime/*
+vendor/*
+schema.sql
+init_db.php
